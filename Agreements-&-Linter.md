@@ -1,4 +1,4 @@
-# Afspraken & Linter
+# Linter & Agreements 
 
 ## Linter:
 
@@ -22,4 +22,4 @@ Linting tools like ESLint allow developers to discover problems with their JavaS
 
 * Any bundled rules are generalizable
 
-
+## Agreements
