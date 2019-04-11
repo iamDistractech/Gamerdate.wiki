@@ -16,7 +16,7 @@ Giovanni has created the feature Game library
 * [Game library](https://github.com/iSirThijs/Gamerdate/issues/4)
 
 Remco has created the feature Matching
-* [Matching](https://github.com/iSirThijs/Gamerdate/issues/3)
+* [Matching](https://github.com/iSirThijs/Gamerdate/issues/2)
 
 Thijs has created the feature Profile page
-* [Profile page](https://github.com/iSirThijs/Gamerdate/issues/3)
+* [Profile page](https://github.com/iSirThijs/Gamerdate/issues/1)
