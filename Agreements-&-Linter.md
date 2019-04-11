@@ -53,6 +53,8 @@ Linting tools like ESLint allow developers to discover problems with their JavaS
 * We use the prefix `fix` for fixes
 * After the prefix `add` or `fix` there is a short(~10 words)descriptive message about the commit
 
+
+## Code Agreements
 ```
  "rules": {
       "indent": [
