@@ -9,4 +9,4 @@ We all developed a feature that we have merged into one app. The features that w
 * Profile page
 
 Emma has created the feature **accounts & register**
-https://github.com/iSirThijs/Gamerdate/issues/3
+[Accounts](https://github.com/iSirThijs/Gamerdate/issues/3)
