@@ -52,3 +52,26 @@ Linting tools like ESLint allow developers to discover problems with their JavaS
 * We use the prefix `add` if something new is added to the branch
 * We use the prefix `fix` for fixes
 * After the prefix `add` or `fix` there is a short(~10 words)descriptive message about the commit
+
+```
+ "rules": {
+      "indent": [
+        "error",
+        "tab"
+      ],
+      "linebreak-style": [
+        "error",
+        "unix"
+      ],
+      "quotes": [
+        "error",
+        "single"
+      ],
+      "semi": [
+        "error",
+        "always"
+      ],
+      "no-var": "error"
+    }
+  },
+```
