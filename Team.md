@@ -9,5 +9,14 @@ We all developed a feature that we have merged into one app. The features that w
 * Profile page
 
 
-Emma has created the feature accounts&register
+Emma has created the feature Accounts&register
 * [Accounts&register](https://github.com/iSirThijs/Gamerdate/issues/3)
+
+Giovanni has created the feature Game library
+* [Game library](https://github.com/iSirThijs/Gamerdate/issues/3)
+
+Remco has created the feature Matching
+* [Matching](https://github.com/iSirThijs/Gamerdate/issues/3)
+
+Thijs has created the feature Profile page
+* [Profile page](https://github.com/iSirThijs/Gamerdate/issues/3)
