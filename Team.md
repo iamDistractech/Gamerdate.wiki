@@ -1,7 +1,7 @@
 # Team roles
 
 
-We all developed a feature that we have merged into one app. The features that we had were:
+Everyone of us developed a feature that we have merged into one app. The features that we had were:
 
 * Accounts&register
 * Game library
