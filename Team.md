@@ -10,4 +10,4 @@ We all developed a feature that we have merged into one app. The features that w
 
 
 Emma has created the feature accounts&register
-*[Accounts&register](https://github.com/iSirThijs/Gamerdate/issues/3)
+* [Accounts&register](https://github.com/iSirThijs/Gamerdate/issues/3)
