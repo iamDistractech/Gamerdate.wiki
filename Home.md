@@ -8,3 +8,5 @@ This repository is based on the repository by Giovanni but also includes code fr
 
 ![app](https://raw.githubusercontent.com/wiki/iSirThijs/Gamerdate/images/screenshot1.png)
 ![app](https://github.com/iSirThijs/Gamerdate/wiki/images/Screenshot2.png)
+![app](https://github.com/iSirThijs/Gamerdate/wiki/images/Screenshot3.png)
+![app]()
