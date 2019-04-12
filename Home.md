@@ -7,3 +7,4 @@ This is a school project for Blok Tech by team 3
 This repository is based on the repository by Giovanni but also includes code from the other team members repository/work
 
 ![app](https://raw.githubusercontent.com/wiki/iSirThijs/Gamerdate/images/screenshot1.png)
+![app](https://github.com/iSirThijs/Gamerdate/wiki/images/Screenshot2.png)
