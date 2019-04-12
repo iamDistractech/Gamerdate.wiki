@@ -1,12 +1,7 @@
 # Team roles
 
 
-Everyone of us developed a feature that we have merged into one app. The features that we had were:
-
-* Accounts&register
-* Game library
-* Matching
-* Profile page
+Everyone of us developed a feature that we have merged into one app. 
 
 
 Emma has created the feature Accounts&register
