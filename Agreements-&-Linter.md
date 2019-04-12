@@ -1,79 +1,25 @@
-# Linter & Agreements 
+# Code Quality agreements
+This page explains the choices and agreements we made about the code quality within the app.
 
-## Linter:
+## Choices and Agreements
+Considering everyones prefrence when coding, we have decided upon the follwing things
 
-We choose Eslint for our project. We were already familiar with this linter and there were good reviews about it.
+### General agreements
+  * We use single quotes `' '`
+  * We indent using `tabs`
+
+### When coding in JavaScript:
+
+Since we want to learn the newest things posible we will write using the ECMASCRIPT specification ES6 and up. Everyone already started developing using the ES6 specification so we agreed to this:
+  * We will use `let` and `const`. `var` is not allowed.
+  * We will use `Promises` and `async/await` to handle asynchronity
+
+## JavaScript linter
+To adhere to our set code standard, we use linters.
+There are serveral linters out there. We decided for  Eslint for our project. We were already familiar with this linter.
 
 Linting tools like ESLint allow developers to discover problems with their JavaScript code without executing it. The primary reason ESLint was created was to allow developers to create their own linting rules. ESLint is designed to have all rules completely pluggable. You can easy install Eslint via npm packages.
 
-### What is good about Eslint:
+Besides our familiarty with the tool ESlint is unopinionated. Which means it discovers problems with our code, but not demand a certain code standard. The code standard we decided can be added using extends, which we did.
 
-* Rule API is used both by bundled and custom rules.
-
-* Additional rules and formatters can be specified at runtime.
-
-* Rules and formatters don't have to be bundled to be used
-
-* Every rule can be turned off or on.
-
-* Every rule can be set to a warning or error individually
-
-* ESLint does not promote any particular coding style
-
-* Any bundled rules are generalizable
-
-# Agreements
-## General
-* English is the coding and documenting language
-* Commits are also in english
-
-## Branches
-### Master branch
-* The master branch is used for deployment
-* The master branch is protected
-
-### Devlopment branch
-* The development branch is the base branch
-* The development branch is used for staging
-* The development branch is protected
-* Open a pull request to merge a feature or fix to this branch(see also Pull Requests)
-
-### Feature branches
-* These are used to create a new feature
-* Use the name of the feature to as the branch name with `feature-` prefix
-* Once a feature is finished the branch should be deleted
-
-## Pull requests
-* When a feature is ready or a milestone has been reached, a pull request can be made
-* The pull request is from a branch into the development branch
-* At least 2 code reviewers are required before merging can be completed
-
-## Commits
-* We use the prefix `add` if something new is added to the branch
-* We use the prefix `fix` for fixes
-* After the prefix `add` or `fix` there is a short(~10 words)descriptive message about the commit
-
-
-## Code Agreements
-```
- "rules": {
-      "indent": [
-        "error",
-        "tab"
-      ],
-      "linebreak-style": [
-        "error",
-        "unix"
-      ],
-      "quotes": [
-        "error",
-        "single"
-      ],
-      "semi": [
-        "error",
-        "always"
-      ],
-      "no-var": "error"
-    }
-  },
-```
+The startup scripts of the app uses eslint to check our standards before the app runs.
