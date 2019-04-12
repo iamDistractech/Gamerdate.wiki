@@ -6,7 +6,7 @@ This is a school project for Blok Tech by team 3
 
 This repository is based on the repository by Giovanni but also includes code from the other team members repository/work
 
-![screenshot1](images/Screenshot 2019-04-12 at 10.10.28.png)
-![screenshot2](images/Screenshot 2019-04-12 at 10.18.34.png)
-![screenshot3](images/Screenshot 2019-04-12 at 10.19.03.png)
-![screenshot4](images/Screenshot 2019-04-12 at 10.19.43.png)
+![screenshot1](images/screenshot1.png)
+![screenshot2](images/Screenshot2.png)
+![screenshot3](images/Screenshot3.png)
+![screenshot4](images/Screenshot4.png)
