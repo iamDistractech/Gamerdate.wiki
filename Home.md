@@ -1,6 +1,6 @@
 **Welcome to the Gamerdate wiki!**
 
-GamerDate is a (web)app which matches users based on the games they play! After making a profile, you can add games to your library and find your player 2!
+GamerDate is a (web)app which matches users based on the games they play! After making a profile, you can add games to your library and find your Gamerdate!
 
 This is a school project for Blok Tech by team 3
 
